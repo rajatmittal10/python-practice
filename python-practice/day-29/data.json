@@ -1,0 +1,6 @@
+{
+    "example.com": {
+        "email": "your_email@example.com",
+        "password": "sample-password-123"
+    }
+}
